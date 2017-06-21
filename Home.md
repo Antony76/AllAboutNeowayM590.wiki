@@ -3,12 +3,12 @@ Welcome to the AllAboutNeowayM590 wiki!
 
 Quick start
 
-`ATI
+<pre><code>ATI
 NEOWAY
 M590
 REVISION 01.30d
 
-OK`
+OK</code></pre>
 
 `AT+CREG?
 +CREG: 0,1`
