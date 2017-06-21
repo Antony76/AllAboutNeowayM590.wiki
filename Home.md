@@ -48,7 +48,8 @@ Coming soon
 Coming soon
 
 # Useful datasheets to download
-Coming soon
+
+[https://github.com/Antony76/AllAboutNeowayM590/tree/master/datasheet](https://github.com/Antony76/AllAboutNeowayM590/tree/master/datasheet)
 
 # Setup to send SMS from several platforms
 
