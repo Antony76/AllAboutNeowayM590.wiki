@@ -3,7 +3,8 @@ Welcome to the AllAboutNeowayM590 wiki!
 
 Quick start
 
-<pre><code>ATI
+<pre><code>
+>ATI
 NEOWAY
 M590
 REVISION 01.30d
