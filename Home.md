@@ -1,8 +1,9 @@
 Welcome to the AllAboutNeowayM590 wiki!
 
 
-Quick start
+# Quick start
 
+Check the module version
 <pre><code>
 >ATI
 NEOWAY
@@ -11,25 +12,25 @@ REVISION 01.30d
 
 OK</code></pre>
 
+Attached to the network
 <pre><code>
 >AT+CREG?
 +CREG: 0,1</code></pre>
 
 
-
-
+Set SMS mode txt
 <pre><code>
 >AT+CMGF=1
 OK</code></pre>
 
 
-
+Set SMS protocol
 <pre><code>
 >AT+CSCS="GSM"
 OK</code></pre>
 
 
-
+Send txte SMS
 <pre><code>
 >AT+CMGS="06********"
 > Hello world<Ctrl+Z>
@@ -41,17 +42,18 @@ OK</code></pre>
 
 
 # Summary
-
+Coming soon
 # Neoway M590 hardware review
-
+Coming soon
 
 
 # Useful datasheets to download
-
+Coming soon
 
 # Setup to send SMS from several platforms
 
 ## Linux computer
+Coming soon
 
 ## Arduino
 Coming soon
