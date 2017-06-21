@@ -3,28 +3,28 @@ Welcome to the AllAboutNeowayM590 wiki!
 
 Quick start
 
-`ATI`
-`NEOWAY`
-`M590`
-`REVISION 01.30d`
+`ATI
+NEOWAY
+M590
+REVISION 01.30d
 
-`OK`
+OK`
 
-`AT+CREG?`
-`+CREG: 0,1`
+`AT+CREG?
++CREG: 0,1`
 
 
-`AT+CMGF=1`
-`OK`
+`AT+CMGF=1
+OK`
 
-`AT+CSCS="GSM"`
-`OK`
+`AT+CSCS="GSM"
+OK`
 
-`AT+CMGS="06********"`
-`> Hello world<Ctrl+Z>`
-`+CMGS: 107`
+`AT+CMGS="06********"
+> Hello world<Ctrl+Z>
++CMGS: 107
 
-`OK`
+OK`
 
 
 # Summary
