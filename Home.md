@@ -11,21 +11,33 @@ REVISION 01.30d
 
 OK</code></pre>
 
-`AT+CREG?
-+CREG: 0,1`
+<pre><code>
+>AT+CREG?
++CREG: 0,1</code></pre>
 
 
-`AT+CMGF=1
-OK`
 
-`AT+CSCS="GSM"
-OK`
 
-`AT+CMGS="06********"
+<pre><code>
+>AT+CMGF=1
+OK</code></pre>
+
+
+
+<pre><code>
+>AT+CSCS="GSM"
+OK</code></pre>
+
+
+
+<pre><code>
+>AT+CMGS="06********"
 > Hello world<Ctrl+Z>
 +CMGS: 107
 
-OK`
+OK</code></pre>
+
+
 
 
 # Summary
