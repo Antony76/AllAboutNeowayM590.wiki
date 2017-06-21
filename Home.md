@@ -18,7 +18,7 @@ Attached to the network
 +CREG: 0,1</code></pre>
 
 
-Set SMS mode txt
+Set SMS mode: text
 <pre><code>
 >AT+CMGF=1
 OK</code></pre>
@@ -30,7 +30,7 @@ Set SMS protocol
 OK</code></pre>
 
 
-Send txte SMS
+Send text SMS
 <pre><code>
 >AT+CMGS="06********"
 > Hello world<Ctrl+Z>
@@ -43,9 +43,9 @@ OK</code></pre>
 
 # Summary
 Coming soon
+
 # Neoway M590 hardware review
 Coming soon
-
 
 # Useful datasheets to download
 Coming soon
