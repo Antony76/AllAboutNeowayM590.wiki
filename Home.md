@@ -30,10 +30,10 @@ Set SMS protocol
 OK</code></pre>
 
 
-Send text SMS
+Send text SMS. 
 <pre><code>
 >AT+CMGS="06********"
-> Hello world<Ctrl+Z>
+> Hello world (Ctrl+Z)
 +CMGS: 107
 
 OK</code></pre>
