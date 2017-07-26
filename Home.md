@@ -60,4 +60,7 @@ Coming soon
 Coming soon
 
 ## Raspberry pi
+
+Neoway M590 GSM/GPRS module is connected to the raspberry pi via the serial port TX, RX. However, the default serial port on Raspberry Pi is occupied by the system console. To connect the module to Raspberry’s serial port you will need to edit the file /boot/cmdline.txt and remove the part console=/dev/ttyAMA0,115000. Reboot is required.
+
 Coming soon
