@@ -63,4 +63,6 @@ Coming soon
 
 Neoway M590 GSM/GPRS module is connected to the raspberry pi via the serial port TX, RX. However, the default serial port on Raspberry Pi is occupied by the system console. To connect the module to Raspberry’s serial port you will need to edit the file /boot/cmdline.txt and remove the part console=/dev/ttyAMA0,115000. Reboot is required.
 
+Please note, this HAT takes over the Raspberry Pi's hardware UART to send/receive data to and from the GSM/GPRS module. So, if you need to use the RX/TX pins with a console cable, you cannot also use this HAT. Instead, you'll have to use a HDMI monitor and keyboard to log in, or use vnc or ssh to connect over the network to your Pi.
+
 Coming soon
