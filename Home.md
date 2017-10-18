@@ -1,5 +1,6 @@
 Welcome to the AllAboutNeowayM590 wiki!
 
+![PCB](https://github.com/Antony76/AllAboutNeowayM590/blob/Fix-v0.1/docs/Raspberry_piB%2B_HAT.jpg)
 
 # Quick start
 
