@@ -16,9 +16,7 @@ Please note, this HAT takes over the Raspberry Pi's hardware UART to send/receiv
 
 
 ###  - HAT EEPROM
-EEDATA/EECLK are connected to a 24C32 EEPROM that contains the name and maker of this HAT
-
-**Not used right now**
+EEDATA/EECLK are connected to a 24C32 EEPROM that contains the name and maker of this HAT. **Not used right now**
 
 
 # Quick start
