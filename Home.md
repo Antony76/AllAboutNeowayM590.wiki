@@ -18,6 +18,34 @@ Please note, this HAT takes over the Raspberry Pi's hardware UART to send/receiv
 
 # Quick start
 
+Connect a serial terminal to the UART port
+<pre><code>
+$ picocom --baud 115200 /dev/ttyAMA0
+
+picocom v1.7
+ 
+port is        : /dev/ttyAMA0
+flowcontrol    : none
+baudrate is    : 115200
+parity is      : none
+databits are   : 8
+escape is      : C-a
+local echo is  : no
+noinit is      : no
+noreset is     : no
+nolock is      : no
+send_cmd is    : sz -vv
+receive_cmd is : rz -vv
+imap is        :
+omap is        :
+emap is        : crcrlf,delbs,
+ 
+Terminal ready
+AT
+OK</code></pre>
+
+
+
 Check the module version
 <pre><code>
 >ATI
