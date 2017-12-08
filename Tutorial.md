@@ -55,7 +55,7 @@ REVISION 01.30d
 
 OK</code></pre>
 
-Attached to the network
+Attach to the network
 <pre><code>
 >AT+CREG?
 +CREG: 0,1</code></pre>
@@ -75,7 +75,7 @@ OK</code></pre>
 
 Send text SMS. 
 <pre><code>
->AT+CMGS="06********"
+>AT+CMGS="06**{phone number}**"
 > Hello world (Ctrl+Z)
 +CMGS: 107
 
