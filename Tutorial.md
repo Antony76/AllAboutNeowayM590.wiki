@@ -15,6 +15,10 @@ Neoway M590 GSM/GPRS module is connected to the raspberry pi via the serial port
 Please note, this HAT takes over the Raspberry Pi's hardware UART to send/receive data to and from the GSM/GPRS module. So, if you need to use the RXD/TXD pins with a console cable, you cannot also use this HAT. Instead, you'll have to use a HDMI monitor and keyboard to log in, or use VNC or SSH to connect over the network to your Pi.
 
 
+###  - HAT EEPROM
+EEDATA/EECLK are connected to a 24C32 EEPROM that contains the name and maker of this HAT (it's not used by the Pi Kernel just yet)
+**Not used right now**
+
 
 # Quick start
 
@@ -86,5 +90,3 @@ OK</code></pre>
 
 
 
-###  - HAT EEPROM
-EEDATA/EECLK are connected to a 24C32 EEPROM that contains the name and maker of this HAT (it's not used by the Pi Kernel just yet)
